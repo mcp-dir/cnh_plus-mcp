@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mcp-dir/cnh_plus-mcp",
+  "title": "CNH Plus",
+  "description": "Driver's license (CNH) data from the CPF: number, registration, RENACH, category, first license, iss",
+  "version": "0.1.0",
+  "repository": {
+    "url": "https://github.com/mcp-dir/cnh_plus-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://api.mcp.ai/p_cnh_plus"
+    }
+  ]
+}
